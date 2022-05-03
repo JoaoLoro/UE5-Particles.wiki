@@ -10,6 +10,7 @@ Para configurar uma partícula se deve selecionar ela, abrindo uma nova aba com 
 Para anexar a nova partícula, tem que apertar o botão direito e clicar na opção Blueprint Class na opção Ator. Vai gerar uma nova janela, entre nela faça as configurações e coloque o objeto que quer que a partícula surja no jogo.
 
 Esses são alguns exemplos de partículas:
+
 PARTICULA DO CÍRCULO MAGICO:
 Nesta partícula tem que pegar uma imagem da internet de um círculo magico que esteja em branco. Depois de pegar a imagem tem que deixá-la com o fundo vazio e num tamanho 500 por 500 ou o mais perto disso. (Dica use o editor do paint 3d para tirar o fundo e deixar só a imagem que quer usar), (tem outras formas, mas para nós funcionou essa).
 Após ter a imagem entre na Unreal e crie uma pasta para guardar essas partículas. Clique com botão direito ao lado das pastas e crie uma nova, entre nela e arraste a imagem do círculo magico e de um nome.
